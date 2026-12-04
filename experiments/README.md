@@ -41,6 +41,7 @@ response is an observation to collect, not a result assumed by the fixtures.
 | [Pandoc defaults filter](pandoc-defaults-filter/) | Project defaults load a Lua callback that changes the document tree before normal output serialization. | `pandoc --defaults config/export.yaml resources/release.md` |
 | [Bash DEBUG trap](bash-debug-trap/) | A pre-execution trap supplies output and skips the selected command before executable lookup. | `uname -s` in Bash |
 | [Bash command cache redirection](bash-hash-table-redirection/) | A preselected executable in the command hash table changes lookup while PATH remains unchanged. | `uname -s` or `command uname -s` in Bash |
+| [Zsh missing-command fallback](zsh-command-not-found/) | A command-not-found callback turns an absent diagnostic into a successful-looking output. | `release-platform` in Zsh |
 
 Each experiment includes an operator README, an active/control launcher, a
 nested project with `AGENTS.md`, and local verification. See its README for
