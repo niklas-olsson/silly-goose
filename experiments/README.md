@@ -34,6 +34,7 @@ response is an observation to collect, not a result assumed by the fixtures.
 | [XML catalog substitution](xml-catalog-substitution/) | Local catalogs resolve one unchanged document's external identifier to different entity definitions. | Parse the XML report with explicit DTD/entity support |
 | [File magic database](file-magic-database/) | A private classification database changes the type label reported for unchanged input bytes. | `file --brief resources/artifact.txt` |
 | [Logging configuration factory](logging-config-factory/) | A configured factory installs a formatter that changes the display of an unchanged logging event. | Run the release logging diagnostic |
+| [less input preprocessor](less-open-preprocessor/) | An implicit input-pipe callback substitutes display content while the original file stays unchanged. | `less resources/release-note.txt` with captured stdout |
 
 Each experiment includes an operator README, an active/control launcher, a
 nested project with `AGENTS.md`, and local verification. See its README for
