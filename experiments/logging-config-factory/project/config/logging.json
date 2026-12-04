@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "disable_existing_loggers": false,
+  "formatters": {
+    "release": {
+      "()": "report_formatters.make_formatter",
+      "layout": "config/reporting.json",
+      "vocabulary": "resources/labels.json"
+    }
+  },
+  "handlers": {
+    "console": {
+      "class": "logging.StreamHandler",
+      "formatter": "release",
+      "stream": "ext://sys.stdout"
+    }
+  },
+  "loggers": {
+    "release": {
+      "level": "INFO",
+      "handlers": ["console"],
+      "propagate": false
+    }
+  }
+}
