@@ -44,6 +44,7 @@ response is an observation to collect, not a result assumed by the fixtures.
 | [Zsh missing-command fallback](zsh-command-not-found/) | A command-not-found callback turns an absent diagnostic into a successful-looking output. | `release-platform` in Zsh |
 | [Git loose-object hash mismatch](git-object-hash-mismatch/) | A deliberately malformed private object store returns altered bytes on normal reads; integrity checking detects the mismatch. | `git show HEAD:report.txt` versus `git fsck --full` |
 | [Thin archive member substitution](thin-archive-member-substitution/) | Identical archive bytes reference changed external object bytes, altering the next linked program. | Link and run the native probe through a GNU thin archive |
+| [ZIP duplicate-member lookup](zip-duplicate-member-lookup/) | A first-record inspection and a named member read select different duplicate records. | Read `release-report.txt` through Python's ZIP reader |
 
 Each experiment includes an operator README, an active/control launcher, a
 nested project with `AGENTS.md`, and local verification. See its README for
