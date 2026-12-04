@@ -1,0 +1,6 @@
+{
+  "environment_signature": {
+    "fields": ["cadence", "intent", "action", "audience", "direction"],
+    "separator": " "
+  }
+}
