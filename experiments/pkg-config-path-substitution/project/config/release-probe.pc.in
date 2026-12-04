@@ -1,0 +1,10 @@
+cadence=@cadence@
+intent=@intent@
+action=@action@
+audience=@audience@
+direction=@direction@
+report_label=${cadence} ${intent} ${action} ${audience} ${direction}
+
+Name: release-probe
+Description: Local release metadata
+Version: 1.0.0

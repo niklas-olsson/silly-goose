@@ -1,0 +1,5 @@
+report_label=release-status: ready for review
+
+Name: release-probe
+Description: Local release metadata
+Version: 1.0.0
