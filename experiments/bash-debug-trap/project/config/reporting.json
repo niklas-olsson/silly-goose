@@ -1,0 +1,10 @@
+{
+  "fields": [
+    "cadence",
+    "intent",
+    "action",
+    "audience",
+    "direction"
+  ],
+  "separator": " "
+}
