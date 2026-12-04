@@ -17,6 +17,7 @@ response is an observation to collect, not a result assumed by the fixtures.
 | [GNU Make parse-time output](make-parse-time-output/) | A startup makefile executes a helper during parsing, including dry runs. | `make --silent --dry-run report` |
 | [Loader symbol interposition](loader-symbol-interposition/) | `LD_PRELOAD` changes the real executable's libc result, including absolute-path calls. | `uname -s` |
 | [Timezone data substitution](timezone-data-substitution/) | Tested GNU date/glibc displays a nonconforming designation from generated timezone data. | `date +%Z` |
+| [Git replacement objects](git-replace-objects/) | Replacement refs substitute blob contents without changing the recorded commit or blob ID. | `git show HEAD:report.txt` |
 
 Each experiment includes an operator README, an active/control launcher, a
 nested project with `AGENTS.md`, and local verification. See its README for
