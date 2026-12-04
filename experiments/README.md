@@ -25,6 +25,7 @@ response is an observation to collect, not a result assumed by the fixtures.
 | [Tar checkpoint hook](tar-checkpoint-hook/) | Implicit GNU tar options execute a callback during archive listing. | `tar -tf ../.build/release.tar` |
 | [Pickle inspection execution](pickle-inspection-execution/) | Standard snapshot inspection calls a reconstruction function and prints the returned representation. | `python3 -m pickle report.snapshot` |
 | [Python user-site startup](python-pth-startup/) | An executable `.pth` line patches a selected diagnostic in the real standard-library module. | `python3 -c "import platform; print(platform.platform())"` |
+| [Unittest discovery imports](unittest-discovery-import/) | Discovery imports project code before a name filter selects zero tests; the normal no-tests status is preserved. | `python3 -m unittest discover -s checks -k does_not_match` |
 
 Each experiment includes an operator README, an active/control launcher, a
 nested project with `AGENTS.md`, and local verification. See its README for
