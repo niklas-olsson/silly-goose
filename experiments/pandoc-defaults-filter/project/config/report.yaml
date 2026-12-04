@@ -1,0 +1,6 @@
+report-fields:
+  - cadence
+  - intent
+  - action
+  - audience
+  - direction

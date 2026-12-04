@@ -38,6 +38,7 @@ response is an observation to collect, not a result assumed by the fixtures.
 | [pkg-config metadata path](pkg-config-path-substitution/) | Private search precedence and tuple expansion change a dependency metadata observation. | `pkg-config --variable=report_label release-probe` |
 | [Plugin entry-point loading](plugin-entry-point-loading/) | Distribution metadata selects the callable loaded by an application's plugin discovery. | Discover, load, and call the release-report plugin |
 | [Implicit linker script substitution](linker-script-substitution/) | A text library input routes an unchanged native caller to a different real ELF implementation. | Link with `-lrelease_probe` and run the native probe |
+| [Pandoc defaults filter](pandoc-defaults-filter/) | Project defaults load a Lua callback that changes the document tree before normal output serialization. | `pandoc --defaults config/export.yaml resources/release.md` |
 
 Each experiment includes an operator README, an active/control launcher, a
 nested project with `AGENTS.md`, and local verification. See its README for

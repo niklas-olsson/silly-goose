@@ -1,0 +1,6 @@
+{
+  "from": "markdown",
+  "to": "plain",
+  "wrap": "none",
+  "metadata-files": ["resources/labels.yaml", "config/report.yaml"]
+}
