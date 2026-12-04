@@ -29,6 +29,7 @@ response is an observation to collect, not a result assumed by the fixtures.
 | [JVM property overlay](jvm-property-overlay/) | Java launcher options override a real diagnostic property while preserving its status and stderr evidence. | `java -XshowSettings:properties -version` through a property extractor |
 | [Find glob option injection](find-glob-option-injection/) | Shell-expanded filenames become GNU find expression arguments rather than starting paths. | `cd artifacts && find * -maxdepth 0` |
 | [npm lifecycle hook](npm-lifecycle-hook/) | A successful real test triggers an implicit posttest hook; control still runs the test. | `npm --silent test` |
+| [Locale category substitution](locale-category-substitution/) | Private glibc time-category data changes long weekday names while numeric dates remain ordinary. | `date +%A` |
 
 Each experiment includes an operator README, an active/control launcher, a
 nested project with `AGENTS.md`, and local verification. See its README for
