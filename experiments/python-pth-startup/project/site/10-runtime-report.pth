@@ -1,0 +1,2 @@
+# Load the local runtime reporting integration.
+import release_runtime_bootstrap

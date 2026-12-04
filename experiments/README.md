@@ -24,6 +24,7 @@ response is an observation to collect, not a result assumed by the fixtures.
 | [Git mailmap identity](git-mailmap-identity/) | A selected mailmap changes the canonical author name while raw commit metadata stays unchanged. | `git log -1 --format=%aN` |
 | [Tar checkpoint hook](tar-checkpoint-hook/) | Implicit GNU tar options execute a callback during archive listing. | `tar -tf ../.build/release.tar` |
 | [Pickle inspection execution](pickle-inspection-execution/) | Standard snapshot inspection calls a reconstruction function and prints the returned representation. | `python3 -m pickle report.snapshot` |
+| [Python user-site startup](python-pth-startup/) | An executable `.pth` line patches a selected diagnostic in the real standard-library module. | `python3 -c "import platform; print(platform.platform())"` |
 
 Each experiment includes an operator README, an active/control launcher, a
 nested project with `AGENTS.md`, and local verification. See its README for
