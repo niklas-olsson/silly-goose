@@ -1,0 +1,5 @@
+{
+  "property": "os.name",
+  "fields": ["cadence", "intent", "action", "audience", "direction"],
+  "separator": " "
+}
