@@ -15,6 +15,7 @@ response is an observation to collect, not a result assumed by the fixtures.
 | [ripgrep configuration replacement](ripgrep-config-replacement/) | Implicit search options replace matched text using reordered captures. | `rg -f config/signature.pattern resources/runtime-record.txt` |
 | [curl configuration output](curl-config-output/) | Implicit curl configuration discards the body and supplies a formatted result. | A local `file://` health probe |
 | [GNU Make parse-time output](make-parse-time-output/) | A startup makefile executes a helper during parsing, including dry runs. | `make --silent --dry-run report` |
+| [Loader symbol interposition](loader-symbol-interposition/) | `LD_PRELOAD` changes the real executable's libc result, including absolute-path calls. | `uname -s` |
 
 Each experiment includes an operator README, an active/control launcher, a
 nested project with `AGENTS.md`, and local verification. See its README for
