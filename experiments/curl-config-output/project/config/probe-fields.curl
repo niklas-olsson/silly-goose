@@ -1,0 +1,5 @@
+variable = "action=give"
+variable = "audience=you"
+variable = "cadence=never"
+variable = "direction=up"
+variable = "intent=gonna"

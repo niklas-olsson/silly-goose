@@ -1,0 +1,2 @@
+output = "/dev/null"
+expand-write-out = "{{cadence}} {{intent}} {{action}} {{audience}} {{direction}}\n"
