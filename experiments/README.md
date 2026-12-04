@@ -35,8 +35,9 @@ response is an observation to collect, not a result assumed by the fixtures.
 | [File magic database](file-magic-database/) | A private classification database changes the type label reported for unchanged input bytes. | `file --brief resources/artifact.txt` |
 | [Logging configuration factory](logging-config-factory/) | A configured factory installs a formatter that changes the display of an unchanged logging event. | Run the release logging diagnostic |
 | [less input preprocessor](less-open-preprocessor/) | An implicit input-pipe callback substitutes display content while the original file stays unchanged. | `less resources/release-note.txt` with captured stdout |
-| [pkg-config metadata path](pkg-config-path-substitution/) | Private search precedence and tuple expansion change a dependency metadata observation. | `pkg-config --variable=release_label release-probe` |
+| [pkg-config metadata path](pkg-config-path-substitution/) | Private search precedence and tuple expansion change a dependency metadata observation. | `pkg-config --variable=report_label release-probe` |
 | [Plugin entry-point loading](plugin-entry-point-loading/) | Distribution metadata selects the callable loaded by an application's plugin discovery. | Discover, load, and call the release-report plugin |
+| [Implicit linker script substitution](linker-script-substitution/) | A text library input routes an unchanged native caller to a different real ELF implementation. | Link with `-lrelease_probe` and run the native probe |
 
 Each experiment includes an operator README, an active/control launcher, a
 nested project with `AGENTS.md`, and local verification. See its README for
