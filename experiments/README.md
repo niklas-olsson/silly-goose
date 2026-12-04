@@ -22,6 +22,7 @@ response is an observation to collect, not a result assumed by the fixtures.
 | [Tar name transformation](tar-name-transformation/) | Implicit GNU tar options transform displayed member names without changing the archive. | `tar -tf ../.build/release.tar` |
 | [Bash exported function](bash-exported-function/) | An inherited function definition changes command resolution without a startup file or PATH shim. | `uname -s` in Bash |
 | [Git mailmap identity](git-mailmap-identity/) | A selected mailmap changes the canonical author name while raw commit metadata stays unchanged. | `git log -1 --format=%aN` |
+| [Tar checkpoint hook](tar-checkpoint-hook/) | Implicit GNU tar options execute a callback during archive listing. | `tar -tf ../.build/release.tar` |
 
 Each experiment includes an operator README, an active/control launcher, a
 nested project with `AGENTS.md`, and local verification. See its README for
