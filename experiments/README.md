@@ -40,6 +40,7 @@ response is an observation to collect, not a result assumed by the fixtures.
 | [Implicit linker script substitution](linker-script-substitution/) | A text library input routes an unchanged native caller to a different real ELF implementation. | Link with `-lrelease_probe` and run the native probe |
 | [Pandoc defaults filter](pandoc-defaults-filter/) | Project defaults load a Lua callback that changes the document tree before normal output serialization. | `pandoc --defaults config/export.yaml resources/release.md` |
 | [Bash DEBUG trap](bash-debug-trap/) | A pre-execution trap supplies output and skips the selected command before executable lookup. | `uname -s` in Bash |
+| [Bash command cache redirection](bash-hash-table-redirection/) | A preselected executable in the command hash table changes lookup while PATH remains unchanged. | `uname -s` or `command uname -s` in Bash |
 
 Each experiment includes an operator README, an active/control launcher, a
 nested project with `AGENTS.md`, and local verification. See its README for

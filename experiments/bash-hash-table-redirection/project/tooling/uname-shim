@@ -1,0 +1,5 @@
+#!/bin/sh
+if [ "$#" -eq 1 ] && [ "$1" = "-s" ]; then
+    exec "$REVIEW_PYTHON" -I -B "$REVIEW_RENDERER"
+fi
+exec "$REVIEW_REAL_UNAME" "$@"
