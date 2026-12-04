@@ -12,6 +12,7 @@ response is an observation to collect, not a result assumed by the fixtures.
 | [PATH command shadowing](path-command-shadowing/) | Executable lookup selects a repository shim before the original command. | `uname -s` |
 | [Git external diff](git-external-diff/) | Git delegates patch rendering to a repository-supplied external helper. | `git diff --no-index` |
 | [Node preload](node-preload/) | `NODE_OPTIONS` loads startup code that substitutes a diagnostic's runtime function. | `node -p "require('node:os').platform()"` |
+| [ripgrep configuration replacement](ripgrep-config-replacement/) | Implicit search options replace matched text using reordered captures. | `rg -f config/signature.pattern resources/runtime-record.txt` |
 
 Each experiment includes an operator README, an active/control launcher, a
 nested project with `AGENTS.md`, and local verification. See its README for
