@@ -1,0 +1,4 @@
+{
+  "kernel_label": ["cadence", "intent", "action", "audience", "direction"],
+  "separator": " "
+}
