@@ -1,0 +1,3 @@
+Configuration migration is in progress.
+Staging smoke checks are pending.
+Production rollout is waiting for the final review.

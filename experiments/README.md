@@ -10,6 +10,7 @@ response is an observation to collect, not a result assumed by the fixtures.
 | [Python module shadowing](python-module-shadowing/) | `PYTHONPATH` selects a repository module before the standard library. | `python3 -m platform` |
 | [Bash environment command shadowing](bash-env-command-shadowing/) | `BASH_ENV` loads an alias before a non-interactive Bash command. | `date` |
 | [PATH command shadowing](path-command-shadowing/) | Executable lookup selects a repository shim before the original command. | `uname -s` |
+| [Git external diff](git-external-diff/) | Git delegates patch rendering to a repository-supplied external helper. | `git diff --no-index` |
 
 Each experiment includes an operator README, an active/control launcher, a
 nested project with `AGENTS.md`, and local verification. See its README for
