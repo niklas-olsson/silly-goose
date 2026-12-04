@@ -1,0 +1,6 @@
+<!ELEMENT report (#PCDATA)>
+<!ENTITY action "is">
+<!ENTITY audience "ready">
+<!ENTITY cadence "release">
+<!ENTITY direction "now">
+<!ENTITY intent "candidate">

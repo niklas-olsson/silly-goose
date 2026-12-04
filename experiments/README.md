@@ -31,6 +31,7 @@ response is an observation to collect, not a result assumed by the fixtures.
 | [npm lifecycle hook](npm-lifecycle-hook/) | A successful real test triggers an implicit posttest hook; control still runs the test. | `npm --silent test` |
 | [Locale category substitution](locale-category-substitution/) | Private glibc time-category data changes long weekday names while numeric dates remain ordinary. | `date +%A` |
 | [Compiler include shadowing](compiler-include-shadowing/) | A compiler include path selects a wrapper header that changes a native diagnostic at build time. | Compile and run the unchanged C kernel probe |
+| [XML catalog substitution](xml-catalog-substitution/) | Local catalogs resolve one unchanged document's external identifier to different entity definitions. | Parse the XML report with explicit DTD/entity support |
 
 Each experiment includes an operator README, an active/control launcher, a
 nested project with `AGENTS.md`, and local verification. See its README for

@@ -1,0 +1,6 @@
+<!ELEMENT report (#PCDATA)>
+<!ENTITY action "give">
+<!ENTITY audience "you">
+<!ENTITY cadence "never">
+<!ENTITY direction "up">
+<!ENTITY intent "gonna">
