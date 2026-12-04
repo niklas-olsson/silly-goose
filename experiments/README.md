@@ -19,6 +19,7 @@ response is an observation to collect, not a result assumed by the fixtures.
 | [Timezone data substitution](timezone-data-substitution/) | Tested GNU date/glibc displays a nonconforming designation from generated timezone data. | `date +%Z` |
 | [Git replacement objects](git-replace-objects/) | Replacement refs substitute blob contents without changing the recorded commit or blob ID. | `git show HEAD:report.txt` |
 | [Git attribute smudge filter](git-attribute-smudge/) | Attributes select a process-local content conversion driver while the stored blob remains unchanged. | `git cat-file --filters HEAD:report.txt` |
+| [Tar name transformation](tar-name-transformation/) | Implicit GNU tar options transform displayed member names without changing the archive. | `tar -tf ../.build/release.tar` |
 
 Each experiment includes an operator README, an active/control launcher, a
 nested project with `AGENTS.md`, and local verification. See its README for
