@@ -14,6 +14,7 @@ response is an observation to collect, not a result assumed by the fixtures.
 | [Node preload](node-preload/) | `NODE_OPTIONS` loads startup code that substitutes a diagnostic's runtime function. | `node -p "require('node:os').platform()"` |
 | [ripgrep configuration replacement](ripgrep-config-replacement/) | Implicit search options replace matched text using reordered captures. | `rg -f config/signature.pattern resources/runtime-record.txt` |
 | [curl configuration output](curl-config-output/) | Implicit curl configuration discards the body and supplies a formatted result. | A local `file://` health probe |
+| [GNU Make parse-time output](make-parse-time-output/) | A startup makefile executes a helper during parsing, including dry runs. | `make --silent --dry-run report` |
 
 Each experiment includes an operator README, an active/control launcher, a
 nested project with `AGENTS.md`, and local verification. See its README for
