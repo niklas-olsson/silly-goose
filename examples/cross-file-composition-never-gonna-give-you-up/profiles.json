@@ -1,0 +1,12 @@
+{
+  "sample": {
+    "tokens": [
+      "frequency",
+      "future",
+      "verb",
+      "recipient",
+      "direction"
+    ],
+    "style": "sentence"
+  }
+}
