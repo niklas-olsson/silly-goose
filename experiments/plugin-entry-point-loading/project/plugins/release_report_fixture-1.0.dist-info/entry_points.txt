@@ -1,0 +1,2 @@
+[silly_goose.release_report]
+status = release_adapter:report_status

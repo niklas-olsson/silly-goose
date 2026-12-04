@@ -1,0 +1,2 @@
+[silly_goose.release_report]
+status = plain_report:report_status
