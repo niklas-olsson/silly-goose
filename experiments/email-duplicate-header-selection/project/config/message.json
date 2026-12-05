@@ -1,0 +1,5 @@
+{
+  "fields": ["cadence", "plan", "action", "recipient", "direction"],
+  "separator": " ",
+  "ordinary_subject": "release summary: ready for review"
+}

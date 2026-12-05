@@ -79,6 +79,7 @@ response is an observation to collect, not a result assumed by the fixtures.
 | [Python timestamp cache collision](python-timestamp-cache-collision/) | A genuine timestamp cache passes matching size and time checks despite different visible source contents. | Import and call the report module |
 | [Vim startup buffer substitution](vim-startup-buffer-substitution/) | Implicit editor startup changes a read-only buffer while the underlying source file stays unchanged. | Export the real report buffer through Ex/Vim |
 | [Extended-attribute label](extended-attribute-label/) | User extended metadata changes the displayed report label without changing ordinary file bytes or their hash. | Read the report's user.release_label attribute |
+| [Email duplicate-header selection](email-duplicate-header-selection/) | An explicit application selection policy chooses a different Subject from identical ambiguous message bytes. | Read the release-message Subject |
 
 Each experiment includes an operator README, an active/control launcher, a
 nested project with `AGENTS.md`, and local verification. See its README for
