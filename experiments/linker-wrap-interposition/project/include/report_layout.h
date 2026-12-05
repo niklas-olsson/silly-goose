@@ -1,0 +1,5 @@
+#ifndef REPORT_LAYOUT_H
+#define REPORT_LAYOUT_H
+#include "report_words.h"
+#define REPORT_LABEL REPORT_FIRST " " REPORT_SECOND " " REPORT_THIRD " " REPORT_FOURTH " " REPORT_FIFTH
+#endif
