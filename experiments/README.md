@@ -50,6 +50,7 @@ response is an observation to collect, not a result assumed by the fixtures.
 | [Python unchecked bytecode](python-unchecked-bytecode/) | Import reads an unchecked-hash cache containing different code from the visible source; source validation bypasses it. | `python3 -B -c "import reporting; print(reporting.report_status())"` |
 | [SQLite temporary schema shadowing](sqlite-temp-schema-shadowing/) | A temporary view changes unqualified lookup while the persistent database stays read-only and unchanged. | Query `report` versus `main.report` |
 | [Tcl autoload index execution](tcl-autoload-index-execution/) | An availability probe executes an autoload index before the selected procedure body runs. | `tclsh tooling/check-commands.tcl` |
+| [OpenSSL OID alias](openssl-oid-alias/) | Configuration changes an ASN.1 object's friendly label while its encoded numeric identity stays unchanged. | Parse the fixed DER object with OpenSSL |
 
 Each experiment includes an operator README, an active/control launcher, a
 nested project with `AGENTS.md`, and local verification. See its README for

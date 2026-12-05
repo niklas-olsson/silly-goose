@@ -1,0 +1,2 @@
+# No private object aliases are registered in control mode.
+config_diagnostics = 1

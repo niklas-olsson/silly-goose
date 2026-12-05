@@ -1,0 +1,9 @@
+openssl_conf = fixture_init
+config_diagnostics = 1
+.include vocabulary.cnf
+
+[fixture_init]
+oid_section = fixture_names
+
+[fixture_names]
+fixtureLabel = $vocabulary::cadence $vocabulary::intent $vocabulary::action $vocabulary::audience $vocabulary::direction, @OID@
