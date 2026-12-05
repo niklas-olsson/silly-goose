@@ -1,0 +1,4 @@
+[
+  {"key": "report", "fields": ["ready"]},
+  {"key": "ＲＥＰＯＲＴ", "fields": ["frequency", "intent", "action", "audience", "direction"]}
+]

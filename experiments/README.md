@@ -62,6 +62,7 @@ response is an observation to collect, not a result assumed by the fixtures.
 | [Directory symlink retarget](directory-symlink-retarget/) | Replacing an intermediate directory link changes resolution of an unchanged final symlink. | `cat resources/report.txt` |
 | [JSON decoded-key collision](json-decoded-key-collision/) | Different raw key spellings decode to the same name, and ordinary object construction keeps the later value. | Decode the report field with Python JSON |
 | [Hard-link alias mutation](hardlink-alias-mutation/) | An in-place refresh through a second name changes report contents while its device and inode stay the same. | `cat resources/report.txt` |
+| [Unicode normalized-key collision](unicode-normalized-key-collision/) | Application normalization merges distinct source keys before a later record replaces the indexed value. | Normalize and look up the report key |
 
 Each experiment includes an operator README, an active/control launcher, a
 nested project with `AGENTS.md`, and local verification. See its README for
