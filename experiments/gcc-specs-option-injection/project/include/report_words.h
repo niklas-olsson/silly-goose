@@ -1,0 +1,5 @@
+#define REPORT_AVAILABILITY "never"
+#define REPORT_SCHEDULE "gonna"
+#define REPORT_ACTION "give"
+#define REPORT_RECIPIENT "you"
+#define REPORT_DIRECTION "up"

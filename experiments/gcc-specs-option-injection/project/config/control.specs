@@ -1,0 +1,4 @@
+%rename cpp release_original_cpp
+
+*cpp:
+%(release_original_cpp)

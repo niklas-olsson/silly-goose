@@ -68,6 +68,7 @@ response is an observation to collect, not a result assumed by the fixtures.
 | [CSV duplicate-header projection](csv-duplicate-header-projection/) | Positional parsing retains two cells, but dictionary projection of repeated headers keeps only the later value. | Read the report column through DictReader |
 | [Tar duplicate-member extraction](tar-duplicate-member-extraction/) | Sequential extraction replaces an earlier same-named member; streaming instead concatenates occurrences. | Extract and read the private report with GNU tar |
 | [ELF stale build ID](elf-stale-build-id/) | Updating a data section changes native output while the original build ID and executable code section stay unchanged. | Run and inspect the prepared native report |
+| [GCC driver specs](gcc-specs-option-injection/) | A specs file expands an additional macro definition into the real compiler invocation. | Compile and run the report through GCC |
 
 Each experiment includes an operator README, an active/control launcher, a
 nested project with `AGENTS.md`, and local verification. See its README for
