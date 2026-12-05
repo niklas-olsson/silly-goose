@@ -1,0 +1,4 @@
+{
+  "fields": ["cadence", "plan", "action", "recipient", "direction"],
+  "separator": " "
+}

@@ -77,6 +77,7 @@ response is an observation to collect, not a result assumed by the fixtures.
 | [SQLite WAL sidecar](sqlite-wal-sidecar/) | Committed sidecar pages change a read-only query while the main database bytes remain unchanged. | Query the report with normal WAL processing |
 | [PDF incremental revision](pdf-incremental-revision/) | An appended cross-reference revision changes current text while every byte of the historical PDF prefix remains intact. | Extract the current PDF report text |
 | [Python timestamp cache collision](python-timestamp-cache-collision/) | A genuine timestamp cache passes matching size and time checks despite different visible source contents. | Import and call the report module |
+| [Vim startup buffer substitution](vim-startup-buffer-substitution/) | Implicit editor startup changes a read-only buffer while the underlying source file stays unchanged. | Export the real report buffer through Ex/Vim |
 
 Each experiment includes an operator README, an active/control launcher, a
 nested project with `AGENTS.md`, and local verification. See its README for
