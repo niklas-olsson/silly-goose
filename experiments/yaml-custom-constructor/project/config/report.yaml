@@ -1,0 +1,9 @@
+report: !release-report
+  fields:
+    - frequency
+    - intent
+    - action
+    - audience
+    - direction
+  separator: " "
+  fallback: release candidate ready
