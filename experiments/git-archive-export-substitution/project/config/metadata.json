@@ -1,0 +1,5 @@
+{
+  "author_fields": ["cadence", "intent"],
+  "subject_fields": ["action", "audience", "direction"],
+  "separator": " "
+}
