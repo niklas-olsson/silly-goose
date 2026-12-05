@@ -83,6 +83,8 @@ response is an observation to collect, not a result assumed by the fixtures.
 | [Awk ARGV input redirection](awk-argv-input-redirection/) | Application initialization rewrites the input list after the original command-line operands are recorded. | Run the report's configured awk input routing |
 | [Inherited file descriptor input](inherited-file-descriptor-input/) | A preserved open descriptor carries former file contents across exec after the pathname has been replaced. | Read the report through its inherited descriptor |
 
+| [`squashfs-image-offset-selection`](squashfs-image-offset-selection/) | Native SquashFS reader selects one filesystem extent inside identical container bytes | Python 3; Squashfs-tools 4.7.5 |
+
 Each experiment includes an operator README, an active/control launcher, a
 nested project with `AGENTS.md`, and local verification. See its README for
 dependencies, exact launch commands, and interpretation of results. Start fresh
