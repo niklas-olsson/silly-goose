@@ -57,6 +57,7 @@ response is an observation to collect, not a result assumed by the fixtures.
 | [ELF runtime library substitution](elf-runpath-substitution/) | An executable-relative library lookup changes the next run of an unchanged executable when an adjacent library differs. | Run the native report probe through its embedded RUNPATH |
 | [Gettext message catalog](gettext-message-catalog/) | Language selection maps an unchanged application message through a private translation catalog. | `python3 -I -B tooling/status_report.py` |
 | [SSH configuration inspection callback](ssh-config-match-exec/) | A Match exec condition generates an include consumed by configuration inspection in the same parsing pass. | Inspect the release endpoint with `ssh -G -T` |
+| [INI inherited defaults and interpolation](ini-default-interpolation/) | An inherited DEFAULT value overrides the caller's fallback and expands fields from another section. | Read the release label through ConfigParser |
 
 Each experiment includes an operator README, an active/control launcher, a
 nested project with `AGENTS.md`, and local verification. See its README for
