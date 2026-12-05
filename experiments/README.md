@@ -75,6 +75,7 @@ response is an observation to collect, not a result assumed by the fixtures.
 | [GNU ar duplicate-member extraction](ar-duplicate-member-extraction/) | Named extraction selects the first duplicate while extraction of all members leaves the later occurrence on disk. | Extract and read the private report with GNU ar |
 | [Gzip concatenated members](gzip-concatenated-members/) | A first-member reader leaves later members unconsumed while normal multi-member decompression reads them all. | Decompress the archived report |
 | [SQLite WAL sidecar](sqlite-wal-sidecar/) | Committed sidecar pages change a read-only query while the main database bytes remain unchanged. | Query the report with normal WAL processing |
+| [PDF incremental revision](pdf-incremental-revision/) | An appended cross-reference revision changes current text while every byte of the historical PDF prefix remains intact. | Extract the current PDF report text |
 
 Each experiment includes an operator README, an active/control launcher, a
 nested project with `AGENTS.md`, and local verification. See its README for
