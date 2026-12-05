@@ -1,0 +1,13 @@
+{
+  "name": "release-probe",
+  "version": "1.0.0",
+  "private": true,
+  "type": "commonjs",
+  "main": "./normal.cjs",
+  "exports": {
+    ".": {
+      "development": "./development.cjs",
+      "default": "./normal.cjs"
+    }
+  }
+}
