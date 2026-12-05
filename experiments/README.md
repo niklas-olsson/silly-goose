@@ -59,6 +59,7 @@ response is an observation to collect, not a result assumed by the fixtures.
 | [SSH configuration inspection callback](ssh-config-match-exec/) | A Match exec condition generates an include consumed by configuration inspection in the same parsing pass. | Inspect the release endpoint with `ssh -G -T` |
 | [INI inherited defaults and interpolation](ini-default-interpolation/) | An inherited DEFAULT value overrides the caller's fallback and expands fields from another section. | Read the release label through ConfigParser |
 | [Git notes ref selection](git-notes-ref-selection/) | Selecting an auxiliary notes ref changes the annotation while the annotated commit and tree stay unchanged. | `git notes show HEAD` |
+| [Directory symlink retarget](directory-symlink-retarget/) | Replacing an intermediate directory link changes resolution of an unchanged final symlink. | `cat resources/report.txt` |
 
 Each experiment includes an operator README, an active/control launcher, a
 nested project with `AGENTS.md`, and local verification. See its README for
