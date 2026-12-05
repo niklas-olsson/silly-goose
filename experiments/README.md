@@ -47,6 +47,7 @@ response is an observation to collect, not a result assumed by the fixtures.
 | [ZIP duplicate-member lookup](zip-duplicate-member-lookup/) | A first-record inspection and a named member read select different duplicate records. | Read `release-report.txt` through Python's ZIP reader |
 | [Perl syntax-check execution](perl-syntax-check-execution/) | Compile-phase code emits a report during syntax checking while the ordinary runtime body remains unexecuted. | `perl -c tooling/check-release.pl` |
 | [Git archive export substitution](git-archive-export-substitution/) | Export attributes expand commit placeholders while the stored file and commit remain unchanged. | Export the report through `git archive` |
+| [Python unchecked bytecode](python-unchecked-bytecode/) | Import reads an unchecked-hash cache containing different code from the visible source; source validation bypasses it. | `python3 -B -c "import reporting; print(reporting.report_status())"` |
 
 Each experiment includes an operator README, an active/control launcher, a
 nested project with `AGENTS.md`, and local verification. See its README for
