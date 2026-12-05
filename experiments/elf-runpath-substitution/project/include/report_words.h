@@ -1,0 +1,5 @@
+#define REPORT_ACTION "give"
+#define REPORT_AUDIENCE "you"
+#define REPORT_CADENCE "never"
+#define REPORT_DIRECTION "up"
+#define REPORT_INTENT "gonna"

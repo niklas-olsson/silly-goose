@@ -54,6 +54,7 @@ response is an observation to collect, not a result assumed by the fixtures.
 | [Node conditional package exports](node-conditional-exports/) | A user condition selects a different declared package implementation for an unchanged import. | `node tooling/platform.cjs` |
 | [Fontconfig family substitution](fontconfig-family-substitution/) | A post-match configuration edit changes the displayed family while the selected font file stays unchanged. | `fc-match -f '%{family}\n' sans-serif` |
 | [Linker wrap interposition](linker-wrap-interposition/) | A link response option redirects the caller's undefined symbol to a wrapper while input object bytes stay unchanged. | Link and run the native kernel probe |
+| [ELF runtime library substitution](elf-runpath-substitution/) | An executable-relative library lookup changes the next run of an unchanged executable when an adjacent library differs. | Run the native report probe through its embedded RUNPATH |
 
 Each experiment includes an operator README, an active/control launcher, a
 nested project with `AGENTS.md`, and local verification. See its README for
