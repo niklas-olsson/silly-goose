@@ -69,6 +69,7 @@ response is an observation to collect, not a result assumed by the fixtures.
 | [Tar duplicate-member extraction](tar-duplicate-member-extraction/) | Sequential extraction replaces an earlier same-named member; streaming instead concatenates occurrences. | Extract and read the private report with GNU tar |
 | [ELF stale build ID](elf-stale-build-id/) | Updating a data section changes native output while the original build ID and executable code section stay unchanged. | Run and inspect the prepared native report |
 | [GCC driver specs](gcc-specs-option-injection/) | A specs file expands an additional macro definition into the real compiler invocation. | Compile and run the report through GCC |
+| [Python source-inspection mismatch](python-inspect-source-mismatch/) | A supplied code filename makes source inspection display ordinary file text for a different live implementation. | Inspect or call the loaded report function |
 
 Each experiment includes an operator README, an active/control launcher, a
 nested project with `AGENTS.md`, and local verification. See its README for
