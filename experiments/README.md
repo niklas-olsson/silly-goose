@@ -70,6 +70,7 @@ response is an observation to collect, not a result assumed by the fixtures.
 | [ELF stale build ID](elf-stale-build-id/) | Updating a data section changes native output while the original build ID and executable code section stay unchanged. | Run and inspect the prepared native report |
 | [GCC driver specs](gcc-specs-option-injection/) | A specs file expands an additional macro definition into the real compiler invocation. | Compile and run the report through GCC |
 | [Python source-inspection mismatch](python-inspect-source-mismatch/) | A supplied code filename makes source inspection display ordinary file text for a different live implementation. | Inspect or call the loaded report function |
+| [MIME filename precedence](mime-filename-precedence/) | Continued Content-Disposition filename parameters take precedence over the unchanged Content-Type name. | Read the local attachment filename |
 
 Each experiment includes an operator README, an active/control launcher, a
 nested project with `AGENTS.md`, and local verification. See its README for

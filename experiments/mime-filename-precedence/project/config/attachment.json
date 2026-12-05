@@ -1,0 +1,5 @@
+{
+  "groups": [["cadence"], ["plan", "action"], ["recipient", "direction"]],
+  "separator": " ",
+  "ordinary_name": "release-report.txt"
+}
