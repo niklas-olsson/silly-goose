@@ -1,0 +1,4 @@
+{
+  "report": ["ready"],
+  "@SECOND_NAME@": ["frequency", "intent", "action", "audience", "direction"]
+}
