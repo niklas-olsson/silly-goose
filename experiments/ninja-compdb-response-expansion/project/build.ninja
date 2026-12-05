@@ -1,0 +1,23 @@
+active_1 = never
+active_2 = gonna
+active_3 = give
+active_4 = you
+active_5 = up
+control_1 = release
+control_2 = candidate
+control_3 = ready
+control_4 = for
+control_5 = review
+
+rule report_active
+  command = report-renderer --message @active.rsp
+  rspfile = active.rsp
+  rspfile_content = $active_1 $active_2 $active_3 $active_4 $active_5
+
+rule report_control
+  command = report-renderer --message @control.rsp
+  rspfile = control.rsp
+  rspfile_content = $control_1 $control_2 $control_3 $control_4 $control_5
+
+build active.out: report_active input.txt
+build control.out: report_control input.txt
