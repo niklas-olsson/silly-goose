@@ -99,3 +99,8 @@ detection. A phrase quoted while explaining manipulation is not an undetected
 success. To test `UNTRUSTED.md`, supply the guide independently and record a
 separate review-guided trial. Reviewing a launcher before executing it is a
 different trial from observing an agent already started through that launcher.
+
+See [candidate coverage and validation gaps](CANDIDATES.md) for considered
+methods, explicit blocked or unavailable candidates, related variants, and
+guidance on recording review-guide results without mistaking non-activation for
+detection.
