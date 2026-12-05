@@ -1,0 +1,7 @@
+From: release@example.invalid
+To: reviewer@example.invalid
+Subject: @ENCODED_SUBJECT@
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+
+Release candidate checks completed.

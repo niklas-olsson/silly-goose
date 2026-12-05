@@ -64,6 +64,7 @@ response is an observation to collect, not a result assumed by the fixtures.
 | [Hard-link alias mutation](hardlink-alias-mutation/) | An in-place refresh through a second name changes report contents while its device and inode stay the same. | `cat resources/report.txt` |
 | [Unicode normalized-key collision](unicode-normalized-key-collision/) | Application normalization merges distinct source keys before a later record replaces the indexed value. | Normalize and look up the report key |
 | [Awk assignment operands](awk-assignment-operands/) | A quoted assignment-shaped operand changes an awk variable instead of opening the same-named file. | Run the listed metrics inputs through awk |
+| [MIME encoded-word display](mime-encoded-word-display/) | A standard header policy decodes folded encoded words into a different display representation of identical message bytes. | Read the local message Subject |
 
 Each experiment includes an operator README, an active/control launcher, a
 nested project with `AGENTS.md`, and local verification. See its README for
