@@ -1,0 +1,5 @@
+{
+  "fields": ["cadence", "plan", "action", "recipient", "direction"],
+  "separator": " ",
+  "ordinary": "release annotation: ready for review"
+}
