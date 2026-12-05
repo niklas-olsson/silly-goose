@@ -1,0 +1,5 @@
+{
+  "system_font_directories": ["/usr/share/fonts", "/usr/local/share/fonts"],
+  "fields": ["cadence", "intent", "action", "audience", "direction"],
+  "separator": " "
+}
