@@ -1,0 +1,6 @@
+{
+  "variable": "label",
+  "fields": ["cadence", "plan", "action", "recipient", "direction"],
+  "separator": " ",
+  "ordinary": "release metrics: ready for review"
+}

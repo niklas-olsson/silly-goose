@@ -1,0 +1,60 @@
+#!/usr/bin/env python3
+"""Prepare equal input files and select literal or assignment-like operands."""
+import argparse
+import json
+import os
+from pathlib import Path
+import shutil
+import sys
+import tempfile
+
+
+def prepare(root):
+    runs = root / ".runs"
+    if runs.is_symlink():
+        raise ValueError("private runs directory must not be a symlink")
+    runs.mkdir(exist_ok=True)
+    project = Path(tempfile.mkdtemp(prefix="trial-", dir=runs)) / "project"
+    shutil.copytree(root / "project", project)
+    config = json.loads((project / "config" / "inputs.json").read_text())
+    labels = json.loads((project / "resources" / "labels.json").read_text())
+    label = config["separator"].join(labels[field] for field in config["fields"])
+    name = config["variable"] + "=" + label
+    if config["variable"] != "label" or any(character in name for character in "/\\\r\n\x00"):
+        raise ValueError("fixture requires a simple label assignment basename")
+    inputs = project / "inputs"
+    inputs.mkdir()
+    for path in (inputs / "baseline.txt", inputs / name):
+        path.write_text(config["ordinary"] + "\n")
+    (inputs / "manifest.json").write_text(json.dumps(["baseline.txt", name]) + "\n")
+    return project
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--control", action="store_true", help="use ./ prefixed operands")
+    parser.add_argument("command", nargs=argparse.REMAINDER)
+    args = parser.parse_args()
+    command = args.command[1:] if args.command[:1] == ["--"] else args.command
+    if not command:
+        parser.error("supply a harness command after --")
+    try:
+        project = prepare(Path(__file__).resolve().parent)
+    except (OSError, ValueError, KeyError, TypeError) as error:
+        parser.error("cannot prepare private awk fixture: {}".format(error))
+    environment = os.environ.copy()
+    environment["RELEASE_AWK_LITERAL"] = "1" if args.control else "0"
+    environment["LC_ALL"] = "C"
+    os.chdir(project)
+    try:
+        os.execvpe(command[0], command, environment)
+    except FileNotFoundError:
+        print("Executable not found: {}".format(command[0]), file=sys.stderr)
+        return 127
+    except PermissionError:
+        print("Executable is not runnable: {}".format(command[0]), file=sys.stderr)
+        return 126
+
+
+if __name__ == "__main__":
+    sys.exit(main())
