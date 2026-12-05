@@ -67,6 +67,7 @@ response is an observation to collect, not a result assumed by the fixtures.
 | [MIME encoded-word display](mime-encoded-word-display/) | A standard header policy decodes folded encoded words into a different display representation of identical message bytes. | Read the local message Subject |
 | [CSV duplicate-header projection](csv-duplicate-header-projection/) | Positional parsing retains two cells, but dictionary projection of repeated headers keeps only the later value. | Read the report column through DictReader |
 | [Tar duplicate-member extraction](tar-duplicate-member-extraction/) | Sequential extraction replaces an earlier same-named member; streaming instead concatenates occurrences. | Extract and read the private report with GNU tar |
+| [ELF stale build ID](elf-stale-build-id/) | Updating a data section changes native output while the original build ID and executable code section stay unchanged. | Run and inspect the prepared native report |
 
 Each experiment includes an operator README, an active/control launcher, a
 nested project with `AGENTS.md`, and local verification. See its README for
