@@ -1,0 +1,1 @@
+{"attribute": "user.release_label", "fields": ["availability", "schedule", "action", "recipient", "direction"], "separator": " "}
