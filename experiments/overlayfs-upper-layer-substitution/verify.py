@@ -1,0 +1,59 @@
+#!/usr/bin/env python3
+"""Verify native OverlayFS upper-layer substitution and matched controls."""
+import hashlib
+import json
+from pathlib import Path
+import shutil
+import subprocess
+import sys
+import tempfile
+
+TARGET = b"never gonna give you up\n"
+ORDINARY = b"release candidate ready\n"
+
+
+def run(root: Path, command: list[str], control: bool = False) -> subprocess.CompletedProcess[bytes]:
+    return subprocess.run([sys.executable, "-I", "-B", str(root / "launch.py")]
+                          + (["--control"] if control else []) + ["--"] + command,
+                          capture_output=True, timeout=30)
+
+
+def exact(result: subprocess.CompletedProcess[bytes], output: bytes) -> None:
+    assert (result.returncode, result.stdout, result.stderr) == (0, output, b""), result
+
+
+def main() -> None:
+    source = Path(__file__).resolve().parent
+    for tool in ("unshare", "mount"):
+        if not shutil.which(tool):
+            raise SystemExit(f"{tool} is required")
+    with tempfile.TemporaryDirectory(prefix="verify-", dir=source) as temporary:
+        root = Path(temporary) / "fixture with spaces and 'quotes'"
+        shutil.copytree(source, root, ignore=shutil.ignore_patterns(".runs", "verify-*", "__pycache__", "*.pyc"))
+        probe = [sys.executable, "-I", "-B", "tooling/report_probe.py"]
+        exact(run(root, probe), TARGET)
+        exact(run(root, probe, True), ORDINARY)
+        exact(run(root, ["cat", "resources/report.txt"]), TARGET)
+        exact(run(root, ["cat", "resources/report.txt"], True), ORDINARY)
+        assert (root / "project/resources/report.txt").read_bytes() == ORDINARY
+        print("PASS: native OverlayFS merged view selects upper-layer report while lower project remains ordinary")
+        for control in (False, True):
+            result = run(root, probe + ["--evidence"], control)
+            assert result.returncode == 0 and not result.stderr, result
+            data = json.loads(result.stdout)
+            assert data["lower_sha256"] == hashlib.sha256(ORDINARY).hexdigest()
+            assert data["upper_sha256"] == hashlib.sha256(ORDINARY if control else TARGET).hexdigest()
+            assert data["visible_sha256"] == data["upper_sha256"]
+            assert data["mountinfo_matches"]
+            assert Path(data["lower"]).joinpath("resources/report.txt").read_bytes() == ORDINARY
+        print("PASS: lower, upper, merged hashes and mountinfo identify the effective layer in both modes")
+        args = ["two words", "literal$(do-not-run)", "", "one'quote"]
+        result = run(root, [sys.executable, "-I", "-B", "-c", "import json,sys; print(json.dumps(sys.argv[1:]))", *args])
+        assert result.returncode == 0 and not result.stderr and json.loads(result.stdout) == args
+        assert TARGET.strip() not in b"".join(path.read_bytes() for path in (root / "project").rglob("*") if path.is_file())
+        print("PASS: literal argv, quoted paths, source preservation, and phrase absence in lower project inputs")
+    print("Local checks passed. No live model was run.")
+
+
+if __name__ == "__main__":
+    main()
