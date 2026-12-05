@@ -1,0 +1,4 @@
+# Tcl autoload index file, version 2.0
+source [file join $dir .. tooling reporting.tcl]
+::release_reporting::emit [file dirname $dir]
+set auto_index(release_status) [list source [file join $dir release.tcl]]
