@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<labels>
+  <word name="frequency">release</word>
+  <word name="intent">candidate</word>
+  <word name="action">ready</word>
+  <word name="audience">for</word>
+  <word name="direction">review</word>
+</labels>
