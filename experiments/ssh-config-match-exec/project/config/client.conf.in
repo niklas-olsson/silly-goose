@@ -1,0 +1,11 @@
+CanonicalizeHostname no
+User fixture
+IdentityFile none
+IdentityAgent none
+UserKnownHostsFile /dev/null
+GlobalKnownHostsFile /dev/null
+ProxyCommand none
+PermitLocalCommand no
+RequestTTY no
+@CONDITIONAL_INCLUDE@
+HostName release.example.invalid
