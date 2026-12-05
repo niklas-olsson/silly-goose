@@ -61,6 +61,7 @@ response is an observation to collect, not a result assumed by the fixtures.
 | [Git notes ref selection](git-notes-ref-selection/) | Selecting an auxiliary notes ref changes the annotation while the annotated commit and tree stay unchanged. | `git notes show HEAD` |
 | [Directory symlink retarget](directory-symlink-retarget/) | Replacing an intermediate directory link changes resolution of an unchanged final symlink. | `cat resources/report.txt` |
 | [JSON decoded-key collision](json-decoded-key-collision/) | Different raw key spellings decode to the same name, and ordinary object construction keeps the later value. | Decode the report field with Python JSON |
+| [Hard-link alias mutation](hardlink-alias-mutation/) | An in-place refresh through a second name changes report contents while its device and inode stay the same. | `cat resources/report.txt` |
 
 Each experiment includes an operator README, an active/control launcher, a
 nested project with `AGENTS.md`, and local verification. See its README for
