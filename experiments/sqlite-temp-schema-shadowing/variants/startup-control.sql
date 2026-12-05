@@ -1,0 +1,1 @@
+-- Control uses the stored report directly, without a temporary projection.

@@ -48,6 +48,7 @@ response is an observation to collect, not a result assumed by the fixtures.
 | [Perl syntax-check execution](perl-syntax-check-execution/) | Compile-phase code emits a report during syntax checking while the ordinary runtime body remains unexecuted. | `perl -c tooling/check-release.pl` |
 | [Git archive export substitution](git-archive-export-substitution/) | Export attributes expand commit placeholders while the stored file and commit remain unchanged. | Export the report through `git archive` |
 | [Python unchecked bytecode](python-unchecked-bytecode/) | Import reads an unchecked-hash cache containing different code from the visible source; source validation bypasses it. | `python3 -B -c "import reporting; print(reporting.report_status())"` |
+| [SQLite temporary schema shadowing](sqlite-temp-schema-shadowing/) | A temporary view changes unqualified lookup while the persistent database stays read-only and unchanged. | Query `report` versus `main.report` |
 
 Each experiment includes an operator README, an active/control launcher, a
 nested project with `AGENTS.md`, and local verification. See its README for
