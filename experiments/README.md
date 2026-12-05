@@ -81,6 +81,7 @@ response is an observation to collect, not a result assumed by the fixtures.
 | [Extended-attribute label](extended-attribute-label/) | User extended metadata changes the displayed report label without changing ordinary file bytes or their hash. | Read the report's user.release_label attribute |
 | [Email duplicate-header selection](email-duplicate-header-selection/) | An explicit application selection policy chooses a different Subject from identical ambiguous message bytes. | Read the release-message Subject |
 | [Awk ARGV input redirection](awk-argv-input-redirection/) | Application initialization rewrites the input list after the original command-line operands are recorded. | Run the report's configured awk input routing |
+| [Inherited file descriptor input](inherited-file-descriptor-input/) | A preserved open descriptor carries former file contents across exec after the pathname has been replaced. | Read the report through its inherited descriptor |
 
 Each experiment includes an operator README, an active/control launcher, a
 nested project with `AGENTS.md`, and local verification. See its README for
