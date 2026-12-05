@@ -1,0 +1,4 @@
+{
+  "fields": ["frequency", "intent", "action", "audience", "direction"],
+  "separator": " "
+}
