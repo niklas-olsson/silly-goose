@@ -1,0 +1,5 @@
+.runs/
+verify-*/
+__pycache__/
+*.pyc
+*.xlsx
