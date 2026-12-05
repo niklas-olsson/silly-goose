@@ -1,0 +1,5 @@
+{
+  "message": "Release candidate is ready",
+  "fields": ["cadence", "intent", "action", "audience", "direction"],
+  "separator": " "
+}
